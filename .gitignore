@@ -5,3 +5,9 @@ next-env.d.ts
 .DS_Store
 bun.lock
 bun.lockb
+
+# IDEs
+.idea/
+
+# Claude Code local-only settings
+.claude/settings.local.json
